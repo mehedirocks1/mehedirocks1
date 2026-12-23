@@ -1,37 +1,47 @@
-# Mehedi Hasan — Network & Cybersecurity Professional 🛡️
+# MehediRocks — Mehedi Hasan, Network & Cybersecurity Professional in Bangladesh
 
-Dhaka, Bangladesh · 9+ years in IT infrastructure, network security and web security
+**Mehedi Hasan (MehediRocks, GitHub: [@mehedirocks1](https://github.com/mehedirocks1))** is a network and cybersecurity professional based in **Dhaka, Bangladesh**, working with **Infrizo IT Solutions**. MehediRocks specializes in FortiGate firewall security, Microsoft 365 security, WordPress security, network security, web application security auditing, email security (SPF, DKIM, DMARC), VPNs, Active Directory, and open-source security tools.
 
-I secure networks, servers and websites for a living — FortiGate firewalls, VPNs,
-Microsoft 365 / Google Workspace, Active Directory, and WordPress/Laravel hardening.
-I also build the tools I wish existed: small, auditable, dependency-free security
-utilities in Python.
+With 9+ years in IT infrastructure, network security and web security, Mehedi Hasan helps businesses in Bangladesh and worldwide secure networks, servers, Microsoft 365 tenants, FortiGate firewalls and WordPress websites — and builds small, auditable, dependency-free Python security tools.
 
-## 🔐 What I do
+## Cybersecurity expertise — MehediRocks
 
-- **Web security auditing** — OWASP WSTG / Top 10, PTES, NIST SP 800-115, CVSS scoring
-- **Network security** — FortiGate, VPN, segmentation, CCTV & endpoint deployment
-- **Email security** — SPF, DKIM, DMARC, anti-spoofing for business domains
-- **WordPress rescue** — hacked-site cleanup, critical-error fixes, hardening
-- **Compliance-minded audits** — ISO/IEC 27001 controls, WCAG 2.1, Core Web Vitals
+- **Network security:** FortiGate firewalls, VPN, network segmentation, LAN/WAN, CCTV and endpoint deployment
+- **Microsoft 365 & Google Workspace security:** tenant hardening, identity, MFA and email protection
+- **WordPress security:** hacked-site cleanup, malware removal, hardening and security audits
+- **Web security auditing:** OWASP WSTG / OWASP Top 10, PTES, NIST SP 800-115, CVSS scoring
+- **Email security:** SPF, DKIM, DMARC and anti-spoofing for business domains
+- **Compliance-minded audits:** ISO/IEC 27001 controls, WCAG 2.1, Core Web Vitals
+- **Open-source security tools:** Python utilities for network auditing, log analysis and security scanning
 
-## 🧰 Open-source security tools
+## Open-source cybersecurity projects by Mehedi Hasan (mehedirocks1)
 
-| Tool | What it does |
+| Project | What it does |
 |---|---|
-| [mail-auth-checker](https://github.com/mehedirocks1/mail-auth-checker) | SPF / DKIM / DMARC / MX grading for any domain |
-| [security-headers-scanner](https://github.com/mehedirocks1/security-headers-scanner) | Grades CSP, HSTS and friends on any URL |
-| [wordpress-security-auditor](https://github.com/mehedirocks1/wordpress-security-auditor) | Passive WordPress hardening audit (authorized use) |
-| [auth-log-analyzer](https://github.com/mehedirocks1/auth-log-analyzer) | SSH brute-force detection from auth.log |
+| [project-sentinel-2027](https://github.com/mehedirocks1/project-sentinel-2027) | Cyber shield / security project by MehediRocks |
+| [local-network-auditor](https://github.com/mehedirocks1/local-network-auditor) | Zero-dependency Python LAN scanner: finds every device on your network, flags new/unknown devices, open ports and services |
+| [wordpress-security-auditor](https://github.com/mehedirocks1/wordpress-security-auditor) | Passive WordPress hardening audit for authorized use |
+| [security-headers-scanner](https://github.com/mehedirocks1/security-headers-scanner) | Grades CSP, HSTS and HTTP security headers for any URL |
+| [auth-log-analyzer](https://github.com/mehedirocks1/auth-log-analyzer) | SSH brute-force detection from Linux auth.log |
+| [mail-auth-checker](https://github.com/mehedirocks1/mail-auth-checker) | SPF / DKIM / DMARC / MX email-security grading for any domain |
+| [bangladesh-bank-security-audit](https://github.com/mehedirocks1/bangladesh-bank-security-audit) | Security audit research focused on Bangladesh banking |
 
-## 🏗️ Also building
+More cybersecurity, network security and WordPress security projects: [github.com/mehedirocks1](https://github.com/mehedirocks1?tab=repositories)
 
-- **Jonobarta** — English news platform (WordPress theme + plugins + Android app)
-- **Infrizo IT Solutions** — IT services & cybersecurity for businesses
+## MehediRocks links
 
-## 📫 Reach me
+- **Portfolio — Mehedi Hasan:** [mehedi-hasan-portfolio-ochre.vercel.app](https://mehedi-hasan-portfolio-ochre.vercel.app)
+- **LinkedIn — Mehedi Hasan:** [linkedin.com/in/mehediofficials](https://www.linkedin.com/in/mehediofficials)
+- **Infrizo IT Solutions:** [infrizo.com](https://infrizo.com)
+- **Jonobarta:** [jonobarta.com](https://jonobarta.com)
+- **Fiverr — MehediRocks:** [fiverr.com/mehedisiam12](https://www.fiverr.com/mehedisiam12)
+- **GitHub — mehedirocks1:** [github.com/mehedirocks1](https://github.com/mehedirocks1)
 
-- Website: [infrizo.com](https://infrizo.com) · [jonobarta.com](https://jonobarta.com)
-- LinkedIn: [linkedin.com/in/mehediofficials](https://www.linkedin.com/in/mehediofficials)
+## Also building
 
-> Responsible disclosure only. I test systems I own or am authorized to test.
+- **Infrizo IT Solutions** — IT services and cybersecurity for businesses in Bangladesh
+- **Jonobarta** — English news platform (WordPress theme, plugins and Android app)
+
+> Responsible disclosure only. MehediRocks tests systems he owns or is authorized to test.
+
+**Keywords:** Mehedi Hasan, MehediRocks, mehedirocks1, cybersecurity Bangladesh, network security Dhaka, FortiGate security, Microsoft 365 security, WordPress security, web security audit, email security, open-source security tools.
