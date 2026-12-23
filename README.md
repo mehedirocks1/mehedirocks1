@@ -24,7 +24,7 @@ With 9+ years in IT infrastructure, network security and web security, Mehedi Ha
 | [security-headers-scanner](https://github.com/mehedirocks1/security-headers-scanner) | Grades CSP, HSTS and HTTP security headers for any URL |
 | [auth-log-analyzer](https://github.com/mehedirocks1/auth-log-analyzer) | SSH brute-force detection from Linux auth.log |
 | [mail-auth-checker](https://github.com/mehedirocks1/mail-auth-checker) | SPF / DKIM / DMARC / MX email-security grading for any domain |
-| [bangladesh-bank-security-audit](https://github.com/mehedirocks1/bangladesh-bank-security-audit) | Security audit research focused on Bangladesh banking |
+| [bangladesh-bank-attack-response](https://github.com/mehedirocks1/bangladesh-bank-attack-response) | Security audit research focused on Bangladesh banking |
 
 More cybersecurity, network security and WordPress security projects: [github.com/mehedirocks1](https://github.com/mehedirocks1?tab=repositories)
 
