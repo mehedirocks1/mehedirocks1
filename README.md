@@ -4,7 +4,7 @@
 
 # mehedirocks — Mehedi Hasan (MehediRocks)
 
-**Network & Cybersecurity Professional · Dhaka, Bangladesh · 9+ years**
+**Network & Cybersecurity Professional · Pentest • Defensive & Offensive Security Expert · Dhaka, Bangladesh · 9+ years**
 
 I secure networks, firewalls, business email and WordPress sites — and build small, auditable, dependency-free Python security tools.
 
@@ -21,6 +21,11 @@ I secure networks, firewalls, business email and WordPress sites — and build s
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![CCNA](https://img.shields.io/badge/CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Pentest](https://img.shields.io/badge/Pentest-B71C1C?style=flat-square)
+![Defensive Security](https://img.shields.io/badge/Defensive_Security-1565C0?style=flat-square)
+![Offensive Security](https://img.shields.io/badge/Offensive_Security-4A148C?style=flat-square)
 ![FortiGate](https://img.shields.io/badge/FortiGate_Firewall-EE3124?style=flat-square&logo=fortinet&logoColor=white)
 ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logo=microsoft&logoColor=white)
@@ -49,7 +54,7 @@ More tools: [security-headers-scanner](https://github.com/mehedirocks1/security-
 - **Network security** — FortiGate / MikroTik firewalls, site-to-site & remote VPN, LAN/WAN, CCTV/NVR
 - **WordPress security** — hacked-site cleanup, critical-error fixes, hardening that keeps owner updates easy
 - **Email security** — SPF, DKIM, DMARC setup and anti-spoofing for Microsoft 365 / Google Workspace
-- **Security auditing** — OWASP Top 10 / WSTG, PTES, NIST SP 800-115, CVSS scoring, ISO/IEC 27001 controls
+- **Pentest • Defensive & Offensive Security** — authorized penetration testing, OWASP Top 10 / WSTG, PTES, NIST SP 800-115, CVSS scoring, ISO/IEC 27001 controls, hardening and detection
 - **Building** — [Infrizo IT Solutions](https://infrizo.com) and [Jonobarta](https://jonobarta.com) (WordPress theme, own plugins, Android app)
 
 ## 🔗 Find mehedirocks
@@ -62,4 +67,4 @@ More tools: [security-headers-scanner](https://github.com/mehedirocks1/security-
 
 > Responsible disclosure only. I test systems I own or am authorized to test. NOT VERIFIED is never reported as "safe".
 
-**Keywords:** Mehedi Hasan, MehediRocks, mehedirocks, mehedirocks1, cybersecurity Bangladesh, network security Dhaka, WordPress security, FortiGate, email security, open-source security tools.
+**Keywords:** Mehedi Hasan, MehediRocks, mehedirocks, mehedirocks1, cybersecurity Bangladesh, network security Dhaka, WordPress security, PHP, CCNA, pentest, defensive security, offensive security, FortiGate, email security, open-source security tools.
