@@ -1,51 +1,65 @@
+<div align="center">
+
+![mehedirocks — Mehedi Hasan (MehediRocks), Network & Cybersecurity, Dhaka](assets/banner.png)
+
 # mehedirocks — Mehedi Hasan (MehediRocks)
 
-Official identity: [mehedirocks](https://mehedirocks1.github.io/mehedirocks.html) · [Portfolio](https://mehedi-hasan-portfolio-ochre.vercel.app/mehedirocks.html)
+**Network & Cybersecurity Professional · Dhaka, Bangladesh · 9+ years**
 
-# MehediRocks — Mehedi Hasan, Network & Cybersecurity Professional in Bangladesh
+I secure networks, firewalls, business email and WordPress sites — and build small, auditable, dependency-free Python security tools.
 
-**Mehedi Hasan (MehediRocks, GitHub: [@mehedirocks1](https://github.com/mehedirocks1))** is a network and cybersecurity professional based in **Dhaka, Bangladesh**, working with **Infrizo IT Solutions**. MehediRocks specializes in FortiGate firewall security, Microsoft 365 security, WordPress security, network security, web application security auditing, email security (SPF, DKIM, DMARC), VPNs, Active Directory, and open-source security tools.
+[![Portfolio](https://img.shields.io/badge/Portfolio-mehedirocks-FFBE28?style=for-the-badge&logo=vercel&logoColor=black)](https://mehedi-hasan-portfolio-ochre.vercel.app/mehedirocks.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mehedi_Hasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehediofficials)
+[![Fiverr](https://img.shields.io/badge/Fiverr-mehedisiam12-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/mehedisiam12)
+[![Hashnode](https://img.shields.io/badge/Hashnode-mehedirocks-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://mehedirocks.hashnode.dev/)
 
-With 9+ years in IT infrastructure, network security and web security, Mehedi Hasan helps businesses in Bangladesh and worldwide secure networks, servers, Microsoft 365 tenants, FortiGate firewalls and WordPress websites — and builds small, auditable, dependency-free Python security tools.
+</div>
 
-## Cybersecurity expertise — MehediRocks
+---
 
-- **Network security:** FortiGate firewalls, VPN, network segmentation, LAN/WAN, CCTV and endpoint deployment
-- **Microsoft 365 & Google Workspace security:** tenant hardening, identity, MFA and email protection
-- **WordPress security:** hacked-site cleanup, malware removal, hardening and security audits
-- **Web security auditing:** OWASP WSTG / OWASP Top 10, PTES, NIST SP 800-115, CVSS scoring
-- **Email security:** SPF, DKIM, DMARC and anti-spoofing for business domains
-- **Compliance-minded audits:** ISO/IEC 27001 controls, WCAG 2.1, Core Web Vitals
-- **Open-source security tools:** Python utilities for network auditing, log analysis and security scanning
+## 🛠️ Skills
 
-## Open-source cybersecurity projects by Mehedi Hasan (mehedirocks1)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![FortiGate](https://img.shields.io/badge/FortiGate_Firewall-EE3124?style=flat-square&logo=fortinet&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logo=microsoft&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white)
+![SPF DKIM DMARC](https://img.shields.io/badge/SPF_·_DKIM_·_DMARC-0A7EA4?style=flat-square&logo=maildotru&logoColor=white)
+![VPN](https://img.shields.io/badge/Site--to--Site_VPN-4B32C3?style=flat-square)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![CCTV / NVR](https://img.shields.io/badge/CCTV_·_NVR-555555?style=flat-square)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+
+## 📌 Pinned Projects
 
 | Project | What it does |
 |---|---|
-| [project-sentinel-2027](https://github.com/mehedirocks1/project-sentinel-2027) | Cyber shield / security project by MehediRocks |
-| [local-network-auditor](https://github.com/mehedirocks1/local-network-auditor) | Zero-dependency Python LAN scanner: finds every device on your network, flags new/unknown devices, open ports and services |
-| [wordpress-security-auditor](https://github.com/mehedirocks1/wordpress-security-auditor) | Passive WordPress hardening audit for authorized use |
-| [security-headers-scanner](https://github.com/mehedirocks1/security-headers-scanner) | Grades CSP, HSTS and HTTP security headers for any URL |
-| [auth-log-analyzer](https://github.com/mehedirocks1/auth-log-analyzer) | SSH brute-force detection from Linux auth.log |
-| [mail-auth-checker](https://github.com/mehedirocks1/mail-auth-checker) | SPF / DKIM / DMARC / MX email-security grading for any domain |
-| [bangladesh-bank-attack-response](https://github.com/mehedirocks1/bangladesh-bank-attack-response) | Security audit research focused on Bangladesh banking |
+| 🔍 [**wordpress-security-auditor**](https://github.com/mehedirocks1/wordpress-security-auditor) | Python WordPress security audit — headers, XML-RPC, user enumeration, wp-config exposure, SSL expiry. Score 0–100 with HTML/PDF report |
+| 🌐 [**local-network-auditor**](https://github.com/mehedirocks1/local-network-auditor) | Sellable local-network audit tool — device discovery, open ports/services, risk findings with Apply + Undo and PDF report |
+| 🛡️ [**owasp-top10-scanner**](https://github.com/mehedirocks1/owasp-top10-scanner) | OWASP Top 10 checks in Python + PHP, real progress, for authorized testing of your own sites |
+| 📱 [**jonobarta-android**](https://github.com/mehedirocks1/jonobarta-android) | Android app for the Jonobarta English news platform |
+| 📝 [**Security headers checklist**](https://mehedirocks1.github.io/security-headers-checklist.html) | Article: the 20-minute security-header check I run on every business website |
 
-More cybersecurity, network security and WordPress security projects: [github.com/mehedirocks1](https://github.com/mehedirocks1?tab=repositories)
+More tools: [security-headers-scanner](https://github.com/mehedirocks1/security-headers-scanner) · [mail-auth-checker](https://github.com/mehedirocks1/mail-auth-checker) · [auth-log-analyzer](https://github.com/mehedirocks1/auth-log-analyzer) · [all repositories](https://github.com/mehedirocks1?tab=repositories)
 
-## MehediRocks links
+## 🎯 What I do
 
-- **Portfolio — Mehedi Hasan:** [mehedi-hasan-portfolio-ochre.vercel.app](https://mehedi-hasan-portfolio-ochre.vercel.app)
-- **LinkedIn — Mehedi Hasan:** [linkedin.com/in/mehediofficials](https://www.linkedin.com/in/mehediofficials)
-- **Infrizo IT Solutions:** [infrizo.com](https://infrizo.com)
-- **Jonobarta:** [jonobarta.com](https://jonobarta.com)
-- **Fiverr — MehediRocks:** [fiverr.com/mehedisiam12](https://www.fiverr.com/mehedisiam12)
-- **GitHub — mehedirocks1:** [github.com/mehedirocks1](https://github.com/mehedirocks1)
+- **Network security** — FortiGate / MikroTik firewalls, site-to-site & remote VPN, LAN/WAN, CCTV/NVR
+- **WordPress security** — hacked-site cleanup, critical-error fixes, hardening that keeps owner updates easy
+- **Email security** — SPF, DKIM, DMARC setup and anti-spoofing for Microsoft 365 / Google Workspace
+- **Security auditing** — OWASP Top 10 / WSTG, PTES, NIST SP 800-115, CVSS scoring, ISO/IEC 27001 controls
+- **Building** — [Infrizo IT Solutions](https://infrizo.com) and [Jonobarta](https://jonobarta.com) (WordPress theme, own plugins, Android app)
 
-## Also building
+## 🔗 Find mehedirocks
 
-- **Infrizo IT Solutions** — IT services and cybersecurity for businesses in Bangladesh
-- **Jonobarta** — English news platform (WordPress theme, plugins and Android app)
+- 🌐 **Identity / Portfolio:** [mehedi-hasan-portfolio-ochre.vercel.app/mehedirocks](https://mehedi-hasan-portfolio-ochre.vercel.app/mehedirocks.html) · [mehedirocks1.github.io/mehedirocks](https://mehedirocks1.github.io/mehedirocks.html)
+- 💼 **LinkedIn:** [linkedin.com/in/mehediofficials](https://www.linkedin.com/in/mehediofficials)
+- 🛒 **Fiverr:** [fiverr.com/mehedisiam12](https://www.fiverr.com/mehedisiam12) — WordPress fixes, security audits, MVP builds
+- ✍️ **Hashnode:** [mehedirocks.hashnode.dev](https://mehedirocks.hashnode.dev/) — practical network & WordPress security notes
+- 📧 **Email:** info@infrizo.com
 
-> Responsible disclosure only. MehediRocks tests systems he owns or is authorized to test.
+> Responsible disclosure only. I test systems I own or am authorized to test. NOT VERIFIED is never reported as "safe".
 
-**Keywords:** Mehedi Hasan, MehediRocks, mehedirocks1, cybersecurity Bangladesh, network security Dhaka, FortiGate security, Microsoft 365 security, WordPress security, web security audit, email security, open-source security tools.
+**Keywords:** Mehedi Hasan, MehediRocks, mehedirocks, mehedirocks1, cybersecurity Bangladesh, network security Dhaka, WordPress security, FortiGate, email security, open-source security tools.
