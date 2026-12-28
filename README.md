@@ -1,3 +1,7 @@
+# mehedirocks — Mehedi Hasan (MehediRocks)
+
+Official identity: [mehedirocks](https://mehedirocks1.github.io/mehedirocks.html) · [Portfolio](https://mehedi-hasan-portfolio-ochre.vercel.app/mehedirocks.html)
+
 # MehediRocks — Mehedi Hasan, Network & Cybersecurity Professional in Bangladesh
 
 **Mehedi Hasan (MehediRocks, GitHub: [@mehedirocks1](https://github.com/mehedirocks1))** is a network and cybersecurity professional based in **Dhaka, Bangladesh**, working with **Infrizo IT Solutions**. MehediRocks specializes in FortiGate firewall security, Microsoft 365 security, WordPress security, network security, web application security auditing, email security (SPF, DKIM, DMARC), VPNs, Active Directory, and open-source security tools.
